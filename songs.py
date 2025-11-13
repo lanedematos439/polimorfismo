@@ -5,7 +5,7 @@ class Musica():
         self.cantor = cantor
 
     def apresentar(self):
-        return f"Sou do genero Música!"
+        return f"Sou do genero Música! Musica aleatoria, nome: {self.nome}, ano: {self.ano_lancamento}, cantor: {self.cantor}"
 
 class MPB(Musica):
     def __init__(self, nome=None, ano_lancamento=None, cantor=None, album=None):
